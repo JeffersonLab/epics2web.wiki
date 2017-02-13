@@ -1,1 +1,1 @@
-Welcome to the epics2web wiki!
+[Advanced Configuration](Advanced-Configuration)
