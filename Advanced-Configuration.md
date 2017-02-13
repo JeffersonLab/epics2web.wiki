@@ -13,3 +13,5 @@ You can configure Tomcat to have a bigger maximum (consider the server memory re
         <param-name>org.apache.tomcat.websocket.binaryBufferSize</param-name>
         <param-value>32768</param-value>
     </context-param>  
+
+This limit can be reached for example by calling the **jlab.epics2web.monitorPvs(pvs)** method with 1000 PV names of 9 characters each.
