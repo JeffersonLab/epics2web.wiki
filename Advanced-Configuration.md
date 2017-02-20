@@ -14,4 +14,4 @@ You can configure Tomcat to have a bigger maximum (consider the server memory re
         <param-value>16384</param-value>
     </context-param>  
 
-This limit can be reached for example by calling the **jlab.epics2web.monitorPvs(pvs)** method with 1000 PV names of 9 characters each.
+Another option is to send monitor / clear requests to the server in batches of no more than a moderate number of PV names.  This is done by default automatically and controlled via the **chunkedRequestPvsCount** option.  With this option disabled the message limit can be reached for example by calling the **jlab.epics2web.monitorPvs(pvs)** method with 1000 PV names of 9 characters each.
