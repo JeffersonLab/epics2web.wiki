@@ -2,3 +2,4 @@
 * [pyPODS](https://github.com/dls-controls/PyPODS)
 * [WebPDA](https://github.com/xihui/WebPDA)
 * [web-epics](https://github.com/AustralianSynchrotron/web-epics)
+* [webopi](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi)
