@@ -1,0 +1,1 @@
+# Java Web Socket Specification (JSR 356) "Irregularities"
