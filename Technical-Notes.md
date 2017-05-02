@@ -1,1 +1,2 @@
 # Java Web Socket Specification (JSR 356) "Irregularities"
+* Determining the client IP address or request headers (User Agent, X-Forwarded-For, etc.) in a web socket server end point is not well defined by the spec and is generally Application Server (Tomcat vs GlassFish vs Wildfly, etc.) dependent.   A complex ThreadLocal approach can be used to avoid proprietary approaches: https://java.net/jira/browse/WEBSOCKET_SPEC-235.
