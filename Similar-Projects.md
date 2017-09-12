@@ -2,6 +2,6 @@
 * [pyPODS](https://github.com/dls-controls/PyPODS)
 * [WebPDA](https://github.com/xihui/WebPDA)
 * [web-epics](https://github.com/AustralianSynchrotron/web-epics)
-* [webopi](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi)
+* [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi)
 * [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf)
 * [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html)
