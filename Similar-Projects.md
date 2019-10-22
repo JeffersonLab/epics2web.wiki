@@ -1,3 +1,4 @@
+* [PV Web Socket](https://github.com/kasemir/pvws)
 * [grafana http / pvAccess API gateway](https://github.com/sasaki77/gfhttpva)
 * [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods)
 * [pyPODS](https://github.com/dls-controls/PyPODS)
