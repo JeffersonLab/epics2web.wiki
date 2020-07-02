@@ -1,3 +1,4 @@
+* [WICA-HTTP] (https://github.com/paulscherrerinstitute/wica-http)
 * [PV Web Socket](https://github.com/kasemir/pvws)
 * [grafana http / pvAccess API gateway](https://github.com/sasaki77/gfhttpva)
 * [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods)
