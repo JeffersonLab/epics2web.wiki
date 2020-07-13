@@ -1,12 +1,15 @@
-* [WICA-HTTP](https://github.com/paulscherrerinstitute/wica-http)
-* [React Automation Studio](https://github.com/wduckitt/React-Automation-Studio)
-* [PV Web Socket](https://github.com/kasemir/pvws)
-* [grafana http / pvAccess API gateway](https://github.com/sasaki77/gfhttpva)
-* [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods)
-* [pyPODS](https://github.com/dls-controls/PyPODS)
-* [WebPDA](https://github.com/xihui/WebPDA)
-* [web-epics](https://github.com/AustralianSynchrotron/web-epics)
-* [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi)
-* [pycaserver](https://github.com/slaclab/pycaserver)
-* [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf)
-* [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html)
+| EPICS Web Network Library | Push/Update Strategy | EPICS Protocol | Description |
+|---|----|----|-----|
+| [coniql](https://github.com/dls-controls/coniql) | ? | CA and PVA | GraphQL interface |
+| [WICA-HTTP](https://github.com/paulscherrerinstitute/wica-http) | Server-Side Events | CA | Web Interface for Controls Applications - built with the Spring Boot library (Java) |
+| [React Automation Studio "pvServer"](https://github.com/wduckitt/React-Automation-Studio) | WebSocket | CA | Python SocketIO |
+| [PV Web Socket](https://github.com/kasemir/pvws) | WebSocket | CA and PVA | |
+| [grafana http / pvAccess API gateway](https://github.com/sasaki77/gfhttpva) | WebSocket | PVA | | 
+| [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods) | | | |
+| [pyPODS](https://github.com/dls-controls/PyPODS) | | | |
+| [WebPDA](https://github.com/xihui/WebPDA) | | | |
+| [web-epics](https://github.com/AustralianSynchrotron/web-epics) | | | |
+| [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | | | |
+| [pycaserver](https://github.com/slaclab/pycaserver) | | | |
+| [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf) | Socket | CA | Browser plugin |
+| [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html) | Socket | CA | Java Applet installed in browser opens socket connection |
