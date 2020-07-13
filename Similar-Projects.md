@@ -7,7 +7,7 @@
 | [PVA API Gateway](https://github.com/sasaki77/gfhttpva) | WebSocket | PVA | Python | [Grafana PVA Plugin](https://github.com/sasaki77/generalpvaccess-datasource) | | [PASJ'18](https://www.pasj.jp/web_publish/pasj2018/proceedings/PDF/THP0/THP099.pdf) | 
 | [epics2web](https://github.com/JeffersonLab/epics2web) | WebSocket | CA | Java | [WEDM](https://github.com/JeffersonLab/wedm), [Puddysticks](https://github.com/JeffersonLab/puddysticks) | | [ICALEPCS'17](https://accelconf.web.cern.ch/icalepcs2017/papers/tupha181.pdf) |
 | [pyPODS](https://github.com/dls-controls/PyPODS) | WebSocket | CA | Python | | | |
-| [WebPODS](https://github.com/diirt/diirt/tree/master/pods/web-pods) | WebSocket | CA | Java | | Part of [Diirt](http://diirt.org/) | [ICALEPCS'15](https://accelconf.web.cern.ch/ICALEPCS2015/talks/thhc3o02_talk.pdf) |
+| [WebPODS](https://github.com/diirt/diirt/wiki/WebPODS-users) | WebSocket | CA | Java | | Part of [Diirt](http://diirt.org/) | [ICALEPCS'15](https://accelconf.web.cern.ch/ICALEPCS2015/talks/thhc3o02_talk.pdf) |
 | [pycaserver](https://github.com/slaclab/pycaserver) | WebSocket | CA | Python | | | |
 | [web-epics](https://github.com/AustralianSynchrotron/web-epics) | WebSocket | CA | Python | | | |
 | [WebPDA](https://github.com/xihui/WebPDA) | WebSocket | CA | Java | | | [ICALEPCS'13](https://accelconf.web.cern.ch/ICALEPCS2013/papers/thcoaab03.pdf) |
