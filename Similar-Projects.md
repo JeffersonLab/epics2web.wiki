@@ -1,8 +1,8 @@
-| EPICS Web Network Library | Push/Update Strategy | EPICS Protocol | Description |
-|---|----|----|-----|
-| [coniql](https://github.com/dls-controls/coniql) | ? | CA and PVA | GraphQL interface |
-| [WICA-HTTP](https://github.com/paulscherrerinstitute/wica-http) | Server-Side Events | CA | Web Interface for Controls Applications - built with the Spring Boot library (Java) |
-| [React Automation Studio "pvServer"](https://github.com/wduckitt/React-Automation-Studio) | WebSocket | CA | Python SocketIO |
+| EPICS Web Network Library | Push/Update Strategy | EPICS Protocol | Description | Paper | 
+|---|----|----|-----|-----|
+| [coniql](https://github.com/dls-controls/coniql) | ? | CA and PVA | GraphQL interface | |
+| [WICA-HTTP](https://github.com/paulscherrerinstitute/wica-http) | Server-Side Events | CA | Web Interface for Controls Applications - built with the Spring Boot library (Java) | |
+| [React Automation Studio "pvServer"](https://github.com/wduckitt/React-Automation-Studio) | WebSocket | CA | Python SocketIO | [Cyclotrons'19](http://accelconf.web.cern.ch/cyclotrons2019/papers/tha03.pdf) |
 | [PV Web Socket](https://github.com/kasemir/pvws) | WebSocket | CA and PVA | Built with Phoebus core-pv and RxJava (Java) |
 | [grafana http / pvAccess API gateway](https://github.com/sasaki77/gfhttpva) | WebSocket | PVA | | 
 | [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods) | | | |
