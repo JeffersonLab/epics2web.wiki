@@ -11,5 +11,5 @@
 | [web-epics](https://github.com/AustralianSynchrotron/web-epics) | | | |
 | [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | | | |
 | [pycaserver](https://github.com/slaclab/pycaserver) | | | |
-| [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf) | Socket | CA | Browser plugin |
+| [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf) | Socket | CA | Browser plugin | [ICALEPCS'09](https://accelconf.web.cern.ch/icalepcs2009/papers/fra001.pdf) |
 | [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html) | Socket | CA | Browser plugin (Java Applet) |
