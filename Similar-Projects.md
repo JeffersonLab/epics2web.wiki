@@ -8,9 +8,9 @@
 | epics2web | WebSocket | CA | Java | [ICALEPCS'17](https://accelconf.web.cern.ch/icalepcs2017/papers/tupha181.pdf) |
 | [pyPODS](https://github.com/dls-controls/PyPODS) | WebSocket | CA | Python | |
 | [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods) | WebSocket | CA | Java | [ICALEPCS'15](https://accelconf.web.cern.ch/ICALEPCS2015/talks/thhc3o02_talk.pdf) |
-| [WebPDA](https://github.com/xihui/WebPDA) | WebSocket | CA | Java | [ICALEPCS'13](https://accelconf.web.cern.ch/ICALEPCS2013/papers/thcoaab03.pdf) |
 | [pycaserver](https://github.com/slaclab/pycaserver) | WebSocket | CA | Python | |
 | [web-epics](https://github.com/AustralianSynchrotron/web-epics) | WebSocket | CA | Python | |
+| [WebPDA](https://github.com/xihui/WebPDA) | WebSocket | CA | Java | [ICALEPCS'13](https://accelconf.web.cern.ch/ICALEPCS2013/papers/thcoaab03.pdf) |
 | [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | HTTP Polling | N/A | Java - Screen Updates transferred to client | [EPICS April'12](https://portal.slac.stanford.edu/sites/conf_public/epics_2012_04/presentations/Chen_Wednesday_Web_OPI.pdf) |
 | [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf) | Socket | CA | Browser plugin | [ICALEPCS'09](https://accelconf.web.cern.ch/icalepcs2009/papers/fra001.pdf) |
 | [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html) | Socket | CA | Browser plugin (Java Applet) |
