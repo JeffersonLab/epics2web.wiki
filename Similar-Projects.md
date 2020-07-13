@@ -1,6 +1,6 @@
 | EPICS Web Network Library | Push/Update Strategy | EPICS Protocol | Description | Paper/Talk | 
 |---|----|----|-----|-----|
-| [coniql](https://github.com/dls-controls/coniql) | ? | CA and PVA | GraphQL interface | |
+| [coniql](https://github.com/dls-controls/coniql) | WebSocket | CA and PVA | GraphQL interface | |
 | [WICA-HTTP](https://github.com/paulscherrerinstitute/wica-http) | Server-Side Events | CA | Web Interface for Controls Applications - built with the Spring Boot library (Java) | |
 | [React Automation Studio "pvServer"](https://github.com/wduckitt/React-Automation-Studio) | WebSocket | CA | Python SocketIO | [Cyclotrons'19](http://accelconf.web.cern.ch/cyclotrons2019/papers/tha03.pdf) |
 | [PV Web Socket](https://github.com/kasemir/pvws) | WebSocket | CA and PVA | Built with Phoebus core-pv and RxJava (Java) | [EPICS June'19](https://indico.cern.ch/event/766611/contributions/3438289/attachments/1855426/3047296/DisplayBuilderWebRuntime.pdf) |
