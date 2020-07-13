@@ -12,4 +12,4 @@
 | [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | | | |
 | [pycaserver](https://github.com/slaclab/pycaserver) | | | |
 | [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf) | Socket | CA | Browser plugin |
-| [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html) | Socket | CA | Java Applet installed in browser opens socket connection |
+| [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html) | Socket | CA | Browser plugin (Java Applet) |
