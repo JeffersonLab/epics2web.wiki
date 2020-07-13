@@ -5,7 +5,7 @@
 | [pvServer](https://github.com/wduckitt/React-Automation-Studio) | WebSocket | CA | Python | [React Automation Studio](https://github.com/wduckitt/React-Automation-Studio) | Built with SocketIO | [Cyclotrons'19](http://accelconf.web.cern.ch/cyclotrons2019/papers/tha03.pdf) |
 | [PV Web Socket](https://github.com/kasemir/pvws) | WebSocket | CA and PVA | Java | [DBWR](https://github.com/kasemir/dbwr) | Built with Phoebus core-pv and RxJava | [EPICS June'19](https://indico.cern.ch/event/766611/contributions/3438289/attachments/1855426/3047296/DisplayBuilderWebRuntime.pdf) |
 | [PVA API Gateway](https://github.com/sasaki77/gfhttpva) | WebSocket | PVA | Python | [Grafana PVA Plugin](https://github.com/sasaki77/generalpvaccess-datasource) | | [PASJ'18](https://www.pasj.jp/web_publish/pasj2018/proceedings/PDF/THP0/THP099.pdf) | 
-| epics2web | WebSocket | CA | Java | [WEDM](https://github.com/JeffersonLab/wedm), [Puddysticks](https://github.com/JeffersonLab/puddysticks) | | [ICALEPCS'17](https://accelconf.web.cern.ch/icalepcs2017/papers/tupha181.pdf) |
+| [epics2web](https://github.com/JeffersonLab/epics2web) | WebSocket | CA | Java | [WEDM](https://github.com/JeffersonLab/wedm), [Puddysticks](https://github.com/JeffersonLab/puddysticks) | | [ICALEPCS'17](https://accelconf.web.cern.ch/icalepcs2017/papers/tupha181.pdf) |
 | [pyPODS](https://github.com/dls-controls/PyPODS) | WebSocket | CA | Python | | | |
 | [WebPODS](https://github.com/diirt/diirt/tree/master/pods/web-pods) | WebSocket | CA | Java | | Part of [Diirt](http://diirt.org/) | [ICALEPCS'15](https://accelconf.web.cern.ch/ICALEPCS2015/talks/thhc3o02_talk.pdf) |
 | [pycaserver](https://github.com/slaclab/pycaserver) | WebSocket | CA | Python | | | |
