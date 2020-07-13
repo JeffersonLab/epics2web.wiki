@@ -5,6 +5,7 @@
 | [React Automation Studio "pvServer"](https://github.com/wduckitt/React-Automation-Studio) | WebSocket | CA | Python SocketIO | [Cyclotrons'19](http://accelconf.web.cern.ch/cyclotrons2019/papers/tha03.pdf) |
 | [PV Web Socket](https://github.com/kasemir/pvws) | WebSocket | CA and PVA | Built with Phoebus core-pv and RxJava (Java) | [EPICS June'19](https://indico.cern.ch/event/766611/contributions/3438289/attachments/1855426/3047296/DisplayBuilderWebRuntime.pdf) |
 | [grafana http / pvAccess API gateway](https://github.com/sasaki77/gfhttpva) | WebSocket | PVA | | 
+| epics2web | WebSocket | CA | Java | [ICALEPCS'17](https://accelconf.web.cern.ch/icalepcs2017/papers/tupha181.pdf) |
 | [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods) | | | |
 | [pyPODS](https://github.com/dls-controls/PyPODS) | | | |
 | [WebPDA](https://github.com/xihui/WebPDA) | | | |
