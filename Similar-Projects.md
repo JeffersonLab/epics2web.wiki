@@ -11,6 +11,6 @@
 | [pycaserver](https://github.com/slaclab/pycaserver) | WebSocket | CA | Python | | |
 | [web-epics](https://github.com/AustralianSynchrotron/web-epics) | WebSocket | CA | Python | | |
 | [WebPDA](https://github.com/xihui/WebPDA) | WebSocket | CA | Java | | [ICALEPCS'13](https://accelconf.web.cern.ch/ICALEPCS2013/papers/thcoaab03.pdf) |
-| [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | HTTP Long Polling | N/A | Java | Screen Updates transferred to client | [EPICS April'12](https://portal.slac.stanford.edu/sites/conf_public/epics_2012_04/presentations/Chen_Wednesday_Web_OPI.pdf) |
+| [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | HTTP Long Polling | CA | Java | Screen Updates transferred to client | [EPICS April'12](https://portal.slac.stanford.edu/sites/conf_public/epics_2012_04/presentations/Chen_Wednesday_Web_OPI.pdf) |
 | [CAML / WebCA](https://epics.anl.gov/meetings/2006-06/Infrastructure/EPICS_with_Cocoa.pdf) | Socket | CA | Objective-C | Browser plugin (Safari Only) | [ICALEPCS'09](https://accelconf.web.cern.ch/icalepcs2009/papers/fra001.pdf) |
 | [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html) | Socket | CA | Java | Browser plugin (Java Applet) |
