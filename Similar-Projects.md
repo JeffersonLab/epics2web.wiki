@@ -8,7 +8,7 @@
 | epics2web | WebSocket | CA | Java | [ICALEPCS'17](https://accelconf.web.cern.ch/icalepcs2017/papers/tupha181.pdf) |
 | [pyPODS](https://github.com/dls-controls/PyPODS) | WebSocket | CA | Python | |
 | [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods) | WebSocket | CA | Java | [ICALEPCS'15](https://accelconf.web.cern.ch/ICALEPCS2015/talks/thhc3o02_talk.pdf) |
-| [WebPDA](https://github.com/xihui/WebPDA) | WebSocket | CA | | [ICALEPCS'13](https://accelconf.web.cern.ch/ICALEPCS2013/papers/thcoaab03.pdf) |
+| [WebPDA](https://github.com/xihui/WebPDA) | WebSocket | CA | Java | [ICALEPCS'13](https://accelconf.web.cern.ch/ICALEPCS2013/papers/thcoaab03.pdf) |
 | [web-epics](https://github.com/AustralianSynchrotron/web-epics) | | | |
 | [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | | | |
 | [pycaserver](https://github.com/slaclab/pycaserver) | | | |
