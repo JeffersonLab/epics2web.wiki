@@ -10,7 +10,7 @@
 | [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods) | WebSocket | CA | Java | [ICALEPCS'15](https://accelconf.web.cern.ch/ICALEPCS2015/talks/thhc3o02_talk.pdf) |
 | [WebPDA](https://github.com/xihui/WebPDA) | WebSocket | CA | Java | [ICALEPCS'13](https://accelconf.web.cern.ch/ICALEPCS2013/papers/thcoaab03.pdf) |
 | [web-epics](https://github.com/AustralianSynchrotron/web-epics) | | | |
-| [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | | | |
-| [pycaserver](https://github.com/slaclab/pycaserver) | | | |
+| [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | HTTP Polling | N/A | Java - Screen Updates transferred to client (performance bottleneck) | |
+| [pycaserver](https://github.com/slaclab/pycaserver) | Websocket | CA | Python | |
 | [CAML / WebCA](https://accelconf.web.cern.ch/accelconf/icalepcs2009/papers/fra001.pdf) | Socket | CA | Browser plugin | [ICALEPCS'09](https://accelconf.web.cern.ch/icalepcs2009/papers/fra001.pdf) |
 | [JDM](https://www.jlab.org/cdev/java/jdm/UserDoc/index.html) | Socket | CA | Browser plugin (Java Applet) |
