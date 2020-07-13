@@ -6,8 +6,8 @@
 | [PV Web Socket](https://github.com/kasemir/pvws) | WebSocket | CA and PVA | Built with Phoebus core-pv and RxJava (Java) | [EPICS June'19](https://indico.cern.ch/event/766611/contributions/3438289/attachments/1855426/3047296/DisplayBuilderWebRuntime.pdf) |
 | [grafana http / pvAccess API gateway](https://github.com/sasaki77/gfhttpva) | WebSocket | PVA | Python | [PASJ'18](https://www.pasj.jp/web_publish/pasj2018/proceedings/PDF/THP0/THP099.pdf) | 
 | epics2web | WebSocket | CA | Java | [ICALEPCS'17](https://accelconf.web.cern.ch/icalepcs2017/papers/tupha181.pdf) |
+| [pyPODS](https://github.com/dls-controls/PyPODS) | WebSocket | CA | Python | |
 | [Diirt / web-pods](https://github.com/diirt/diirt/tree/master/pods/web-pods) | WebSocket | CA | Java | [ICALEPCS'15](https://accelconf.web.cern.ch/ICALEPCS2015/talks/thhc3o02_talk.pdf) |
-| [pyPODS](https://github.com/dls-controls/PyPODS) | | | |
 | [WebPDA](https://github.com/xihui/WebPDA) | | | |
 | [web-epics](https://github.com/AustralianSynchrotron/web-epics) | | | |
 | [WebOPI](https://github.com/ControlSystemStudio/cs-studio/wiki/webopi) | | | |
