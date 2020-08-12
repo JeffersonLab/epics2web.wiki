@@ -1,3 +1,1 @@
-[Advanced Configuration](Advanced-Configuration)    
-[Similar Projects](Similar-Projects)   
-[Technical Notes](Technical-Notes)   
+Use the page navigation pane to locate topics.
