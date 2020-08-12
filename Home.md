@@ -1,1 +1,1 @@
-Use the page navigation pane to locate topics.
+Use the _Pages_ navigation pane to locate topics.
