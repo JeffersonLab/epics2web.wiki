@@ -1,8 +1,14 @@
 ---
-- [Get](https://github.com/JeffersonLab/epics2web)
+- [Get Usage](https://github.com/JeffersonLab/epics2web/wiki/API-Reference#get-usage)
+- [Monitor Usage](https://github.com/JeffersonLab/epics2web/wiki/API-Reference#monitor-usage)
+- [Client Library](https://github.com/JeffersonLab/epics2web/wiki/API-Reference#client-library)
+   - [Methods](https://github.com/JeffersonLab/epics2web/wiki/API-Reference#methods)
+   - [Events](https://github.com/JeffersonLab/epics2web/wiki/API-Reference#events)
+   - [Options](https://github.com/JeffersonLab/epics2web/wiki/API-Reference#options)
+
 ---
 
-# Get
+# Get Usage
 
 Submit one or more parameters of name "pv" to the __epics2web/caget__ URL.  The response is a JSON object of the form:
 
@@ -18,9 +24,9 @@ Failure:
 
 **Note**: You can optionally provide a parameter named "n" (the value can be anything) and it will be treated like "caget -n", which results in enum type PVs returning the numeric value instead of the string label.
 
-### Monitor
+# Monitor Usage
 
-#### Example
+## Example
 
 ```JavaScript
 var options = {},
@@ -51,7 +57,9 @@ con.oninfo = function (e) {
 };
 ```
 
-#### Methods
+# Client Library
+
+## Methods
 
 **jlab.epics2web.ClientConnection(options)**  
 Create a new ClientConnection.  
@@ -112,7 +120,7 @@ Convenience function for info event.  If more than one callback is needed use Cl
 Convenience function for pong event.  If more than one callback is needed use ClientConnection.addEventListener instead.  
 *Input:* function - the function to call  
 
-#### Events
+## Events
 - *open* - This event is triggered after the socket is open
 - *close* - This event is triggered after the socket is closed
 - *connecting* - This event is triggered as the socket is connecting
@@ -143,7 +151,7 @@ Convenience function for pong event.  If more than one callback is needed use Cl
 
 **Note:** EPICS Compound types are not supported (DBR_STS, DBR_TIME, DBR_GR, and DBR_CTRL).
 
-#### Options
+## Options
 | Name | Description | Default |
 |------|-------------|---------|
 | url | Path to epics2web web socket monitor | "ws://" + window.location.host + "/epics2web/monitor" |
